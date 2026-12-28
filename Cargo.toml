@@ -3,7 +3,14 @@ name = "rs-filepath2mime"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts the file path strings to mime types."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-filepath2mime"
+documentation = "https://docs.rs/rs-filepath2mime/latest"
+keywords = [ "filepath", "mime", "wasi", "cli" ]
+
 exclude = [
+  "filepath2mime.wasm",
 ]
 
 [lints.rust]
